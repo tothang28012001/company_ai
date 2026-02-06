@@ -1,0 +1,16 @@
+EA Sports IT Support Guide
+
+Password Reset:
+Employees can reset their password using the internal IT portal.
+If access is unavailable, contact IT Support directly.
+
+VPN Access:
+VPN access is required when connecting to internal systems remotely.
+Requests for VPN access must be approved by the employee's manager.
+
+Hardware Requests:
+Employees may request new hardware through the IT ticketing system.
+Standard hardware includes a laptop, monitor, and peripherals.
+
+Support Hours:
+IT Support is available Monday to Friday, 8:00 AM to 6:00 PM.

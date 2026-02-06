@@ -1,0 +1,30 @@
+# --- Security (CRITICAL) ---
+# Never commit environment variables containing API keys!
+.env
+.env.local
+.env.*.local
+
+# --- Python ---
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# --- Frontend (Node.js) ---
+# These are huge and can be re-installed via npm install
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.DS_Store
+
+# --- Vector Store (Deployment Strategy) ---
+# Usually, we ignore data files. 
+# BUT for Render, we NEED to commit the index so the server can read it.
+# So we intentionally do NOT ignore these:
+# backend/vectorstore/faiss_index.bin
+# backend/vectorstore/faiss_index.bin.meta
+
+# --- Raw Data ---
+# Optional: Decide if you want to commit your raw PDFs. 
+# Usually we keep them private, but for this MVP it's fine to commit them.
+# data/raw_docs/

@@ -1,0 +1,16 @@
+EA Sports Engineering Handbook
+
+All production code must be reviewed by at least one other engineer
+before being merged into the main branch.
+
+The primary programming languages used are C++, Python, and JavaScript.
+
+Deployment Policy:
+Production deployments are scheduled during approved release windows.
+Emergency hotfixes require approval from the engineering manager.
+
+Engineering Tools:
+- GitHub for source control
+- Jira for issue tracking
+- Confluence for documentation
+- Slack for internal communication
